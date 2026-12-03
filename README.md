@@ -1,21 +1,22 @@
-## Olá, sou o Pedro Augusto Gomes de Araújo :wave:
+
+## Olá, sou o Pedro Augusto Gomes de Araújo 👋
 
 Estudante de **Ciência da Computação na PUC Minas**, apaixonado por tecnologia e desenvolvimento de soluções práticas. Tenho experiência em projetos acadêmicos e estou constantemente buscando evoluir minhas habilidades em diferentes áreas da tecnologia.
 
 ---
 
-### :rocket: Sobre mim
+### 🚀 Sobre mim
 
-- :computer: Interesse em **Desenvolvimento de Software, Inteligência Artificial e Segurança da Informação**
-- :brain: Experiência com **lógica de programação, estruturas de dados e desenvolvimento web**
-- :telescope: Atualmente desenvolvendo projetos para fortalecer meu portfólio
-- :handshake: Experiência em desenvolvimento de projetos em equipe
+- 💻 Interesse em **Desenvolvimento de Software, Inteligência Artificial e Segurança da Informação**
+- 🧠 Experiência com **lógica de programação, estruturas de dados e desenvolvimento web**
+- 🔭 Atualmente desenvolvendo projetos para fortalecer meu portfólio
+- 🤝 Experiência em desenvolvimento de projetos em equipe
 
 ---
 
-### :robot: Linguagens e Tecnologias
+### 🤖 Linguagens e Tecnologias
 
-<p align="left"> 
+<p align="left">
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="45" title="Java"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="45" title="C"/>
@@ -31,28 +32,19 @@ Estudante de **Ciência da Computação na PUC Minas**, apaixonado por tecnologi
 
 ---
 
-### :bar_chart: Estatísticas 
+### 📊 Estatísticas
 
 <p align="left">
-  <img 
-    alt="GitHub Stats" 
-    height="200"
-    src="https://github-readme-stats-eight-theta.vercel.app/api?username=pedrogda&show_icons=true&theme=transparent&include_all_commits=true&count_private=true"
-  />
-
-  <img 
-    alt="GitHub Languages" 
-    height="200"
-    src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=pedrogda&theme=transparent&layout=compact&langs_count=8"
-  />
+  <img alt="GitHub Stats" height="200" src="./profile/stats.svg" />
+  <img alt="GitHub Languages" height="200" src="./profile/top-langs.svg" />
 </p>
 
 <br clear="both" />
 
 ---
 
-### :mailbox: Contato
+### 📫 Contato
 
-- :e_mail: Email: [pedro.augusto.gda@gmail.com](mailto:pedro.augusto.gda@gmail.com)  
-- :briefcase: LinkedIn: [Pedro Augusto no LinkedIn](https://www.linkedin.com/in/pedro-augusto-gomes-de-araujo)  
-- :computer: GitHub: [pedrogda no GitHub](https://github.com/pedrogda)
+- 📧 Email: [pedro.augusto.gda@gmail.com](mailto:pedro.augusto.gda@gmail.com)  
+- 💼 LinkedIn: [Pedro Augusto no LinkedIn](https://www.linkedin.com/in/pedro-augusto-gomes-de-araujo)  
+- 💻 GitHub: [pedrogda no GitHub](https://github.com/pedrogda)
